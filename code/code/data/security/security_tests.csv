@@ -1,0 +1,22 @@
+test,expected,trials,accepted_or_succeeded,rejected_or_failed
+honest audit (correctness),accept,100,100,0
+Forgery T=Z^r on OLD scheme (control),accept,100,100,0
+Forgery (T=Z^r) on current scheme,reject,100,0,100
+Deletion attack (mu=0, T=1),reject,100,0,100
+data deleted, tags kept (guess mu),reject,100,0,100
+single challenged block corrupted,reject,100,0,100
+Block reordering (data+tag moved),reject,100,0,100
+Cross-file mix-and-match,reject,100,0,100
+Replay of old version (rollback),reject,100,0,100
+honest audit of updated version,accept,100,100,0
+registry accepts ver=2 (KS nodes),accept,5,5,0
+registry re-registration of ver=1,reject,5,0,5
+Forged metadata (old signature),reject,5,0,5
+Tag replaced (signed by another key),reject,5,0,5
+c=1 recovery m=mu/v (masked),fail,100,0,100
+c=1 recovery WITHOUT masking (control),succeed,100,100,0
+Byzantine dealer detected (complaints),detect,1,1,0
+Byzantine dealer disqualified,detect,1,1,0
+keygen succeeds after disqualification,accept,1,1,0
+Malicious KS response filtered (t-1 bad),detect,100,100,0
+rogue key registration (unissued B, wrong PoP),reject,5,0,5

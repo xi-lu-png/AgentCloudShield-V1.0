@@ -1,0 +1,20 @@
+key,value
+cpu,Intel(R) Xeon(R) W-2235 CPU @ 3.80GHz
+physical_cores,6
+hardware_threads,12
+physical_memory_GB,16.7
+os,Windows 10 10.0 amd64
+jvm,OpenJDK 64-Bit Server VM 17.0.19
+jvm_max_heap_GB,10.7
+pairing_library,JPBC 2.0.0 (pure Java; native PBC disabled)
+pairing_type,Type A symmetric (supersingular y^2=x^3+x)
+q_bits,160
+field_p_bits,512
+G_bytes,128
+GT_bytes,128
+Zq_bytes,20
+sector_bytes,19
+repetitions_default,10
+repetitions_heavy,5
+worker_threads_parallel_phases,12
+workload,simulated pseudo-random bytes (java.util.Random; seed 20260927; 16 MB stream + 64 x 512 KB agents)

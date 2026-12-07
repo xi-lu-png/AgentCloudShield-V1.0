@@ -1,0 +1,18 @@
+# ---- 编译产物（发布用的可运行包 zip 已附带预编译 out\，仓库仅跟踪源码） ----
+out/
+
+# ---- 运行时生成（测试床密钥库、随机口令、日志） ----
+*.log
+tls/
+hpcc-ks.pass
+*.p12
+
+# ---- 系统与编辑器杂物 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+*~
