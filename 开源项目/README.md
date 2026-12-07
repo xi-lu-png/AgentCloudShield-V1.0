@@ -6,13 +6,13 @@
 
 ## 系统演示视频
 
-完整的系统界面功能演示录制（约 35 MB），涵盖八大功能模块的实际操作过程。下方播放器显示视频封面，点击 ▶ 即可直接观看：
+完整的系统界面功能演示录制，涵盖八大功能模块的实际操作过程。下方播放器显示视频封面，点击 ▶ 即可直接观看：
 
-<video src="https://raw.githubusercontent.com/xi-lu-png/AgentCloudShield-V1.0/main/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/%E7%B3%BB%E7%BB%9F%E7%95%8C%E9%9D%A2%E5%BD%95%E5%88%B6.mp4" controls width="720"></video>
+<video src="https://cdn.jsdelivr.net/gh/xi-lu-png/AgentCloudShield-V1.0@a8e9aafa2347660d0e5196baef309de8506be7c9/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/demo-compressed.mp4" controls width="720"></video>
 
-> 若播放器无法加载（部分网络环境屏蔽 raw.githubusercontent.com），可改用：
-> ① [GitHub 文件页观看](https://github.com/xi-lu-png/AgentCloudShield-V1.0/blob/main/开源项目/系统界面录制.mp4)；
-> ② [下载到本地观看（Release 附件）](https://github.com/xi-lu-png/AgentCloudShield-V1.0/releases/download/V0.1.0/demo-ui-walkthrough.mp4)。
+> 上方播放器经 jsDelivr CDN 分发（1280×658 网页版，约 9.7 MB）。观看原始录制（2240×1150，约 35 MB）或播放器无法加载时，可：
+> ① [GitHub 文件页观看原版](https://github.com/xi-lu-png/AgentCloudShield-V1.0/blob/main/开源项目/系统界面录制.mp4)；
+> ② [下载原版到本地观看（Release 附件）](https://github.com/xi-lu-png/AgentCloudShield-V1.0/releases/download/V0.1.0/demo-ui-walkthrough.mp4)。
 
 ---
 
