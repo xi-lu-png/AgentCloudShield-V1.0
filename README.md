@@ -10,8 +10,6 @@
 
 [![系统演示视频封面](https://cdn.jsdelivr.net/gh/xi-lu-png/AgentCloudShield-V1.0@6149177e405e50de6622e4f062e570bb293346a2/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/demo-cover.png)](https://cdn.jsdelivr.net/gh/xi-lu-png/AgentCloudShield-V1.0@a8e9aafa2347660d0e5196baef309de8506be7c9/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/demo-compressed.mp4)
 
-<video src="https://raw.githubusercontent.com/xi-lu-png/AgentCloudShield-V1.0/main/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/demo-compressed.mp4" controls width="720"></video>
-
 > 观看原始录制（2240×1150，约 35 MB）：
 > ① [GitHub 文件页观看原版](https://github.com/xi-lu-png/AgentCloudShield-V1.0/blob/main/开源项目/系统界面录制.mp4)；
 > ② [下载原版到本地观看（Release 附件）](https://github.com/xi-lu-png/AgentCloudShield-V1.0/releases/download/V0.1.0/demo-ui-walkthrough.mp4)。
